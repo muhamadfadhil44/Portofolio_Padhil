@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portofolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">My Portosintesis</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <video src="funtime.mp4" autoplay muted loop></video>
+    <div>
+      <h1>Hello, I'm <span>M. Fadhil Rahman A</span></h1>
+      <p>I'm a web developer (Still Learning)</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- Social -->
+  <section class="socials">
+    <div class="social-icons">
+      <a href="https://www.roblox.com/users/891956913/profile" target="_blank"><img src="roblox.png" alt="Roblox" style="height: 32px;"></a>
+      <a href="https://github.com/" target="_blank"><img src="Github-Logo.png" alt="Github" style="height: 32px;"></a>
+      <a href="mailto:silmioldodu@gmail.com"><img src="gmail.webp" alt="Gmail" style="height: 32px;"></a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I’m a web developer passionate about creating clean, responsive, and user-friendly websites. With skills in HTML and CSS, I enjoy transforming ideas into functional designs that look great on any device. I’m always exploring new ways to improve my work and bring creative concepts to life through code.
+</p>
+    <div class="info-boxes">
+      <div class="box"><h3>Hobby</h3><p>Listening to music</p></div>
+      <div class="box"><h3>Favorite Food</h3><p>Anything</p></div>
+      <div class="box"><h3>Dream</h3><p>To be successful</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <p>This is my project</p>
+
+    <section id="projek">
+            <div class="container">
+  
+                <div class="projek-grid">
+                    <!-- Projek 1 -->
+                    <div class="projek-card">
+                        <img src="bayu.jpg" alt="Gambar Projek 1">
+                        <div class="projek-info">
+                            <h3>Aplikasi E-commerce</h3>
+                            <p>Sebuah platform e-commerce lengkap yang dibangun dengan MERN stack (MongoDB, Express, React, Node.js).</p>
+                            <div class="projek-links">
+                                <a href="#" target="_blank">Live Demo</a>
+                                <a href="#" target="_blank">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projek 2 -->
+                    <div class="projek-card">
+                        <img src="daniel.jpg" alt="Gambar Projek 2">
+                        <div class="projek-info">
+                            <h3>Website Landing Page</h3>
+                            <p>Landing page yang responsif dan modern untuk sebuah startup teknologi, dibuat dengan HTML, CSS, dan JavaScript.</p>
+                            <div class="projek-links">
+                                <a href="#" target="_blank">Live Demo</a>
+                                <a href="#" target="_blank">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projek 3 -->
+                    <div class="projek-card">
+                        <img src="wlee.jpg" alt="Gambar Projek 3">
+                        <div class="projek-info">
+                            <h3>Aplikasi Catatan</h3>
+                            <p>Aplikasi pencatat sederhana dengan fitur otentikasi pengguna yang dibuat menggunakan Vue.js dan Firebase.</p>
+                            <div class="projek-links">
+                                <a href="#" target="_blank">Live Demo</a>
+                                <a href="#" target="_blank">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <p>Bored?Here some videos (click the logo)</p>
+
+    <div class="airline-selector">
+      <img src="Garuda-Indonesia-logo-01.png" alt="Garuda" onclick="selectAirline('garuda')">
+      <img src="emirates.jpg" alt="Emirates" onclick="selectAirline('emirates')">
+      <img src="qatar.jpg" alt="Qatar" onclick="selectAirline('qatar')">
+      <img src="singa.jpg" alt="Singapore" onclick="selectAirline('singapore')">
+    </div>
+    <div class="airline-video">
+      <video id="airlineVideo" width="640" height="360" autoplay loop muted>
+        <source id="videoSource" src="garuda.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <h2>Suara Anggota & Relawan</h2>
+    <p>Testimoni dari anggota aktif dan relawan yang telah berkontribusi dalam berbagai program kami.</p>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <p>"Lebih baik jadi cupu daripada jadi cepu"</p>
+        <h4>Mahdi Fawwaz</h4>
+        <span>Siswa Kelas 10 RPL</span>
+      </div>
+      <div class="testimonial-card">
+        <p>"Minum gw cuy kalo haus"</p>
+        <h4>Nutri Sari</h4>
+        <span>Merek minuman</span>
+      </div>
+      <div class="testimonial-card">
+        <p>"Ketawa Roblox"</p>
+        <h4>King Rehan</h4>
+        <span>King</span>
+      </div>
+      <div class="testimonial-card">
+        <p>"Menjadi relawan di program kesehatan masyarakat mengajarkan saya tentang empati..."</p>
+        <h4>Maya Sari</h4>
+        <span>Relawan Kesehatan - 1.5 Tahun</span>
+      </div>
+      <div class="testimonial-card">
+        <p>"Sebagai ketua divisi, saya bangga melihat dedikasi anggota muda..."</p>
+        <h4>Bagas Titik Kumpul</h4>
+        <span>Manusia</span>
+      </div>
+      <div class="testimonial-card">
+        <p>"Dari yang awalnya pemalu, kini saya berani memimpin tim..."</p>
+        <h4>Rina Kartika</h4>
+        <span>Anggota Aktif - Tim Kreatif</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <script>
+    function selectAirline(airline) {
+      const video = document.getElementById('airlineVideo');
+      const source = document.getElementById('videoSource');
+      if (airline === 'garuda') {
+        source.src = 'garuda.mp4';
+      } else if (airline === 'emirates') {
+        source.src = 'emirates.mp4';
+      } else if (airline === 'qatar') {
+        source.src = 'qatar.mp4';
+      } else if (airline === 'singapore') {
+        source.src = 'singa.mp4';
+      }
+      video.load();
+      video.play();
+    }
+    
+  </script>
+
+   <footer>
+    <h2>Thank You!</h2>
+    <p>Thank you for visiting my portfolio. See you on the next project.!</p>
+  </footer>
+
+</body>
+</html>
